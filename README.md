@@ -6,7 +6,7 @@
 </h3>
 
 <p align="center">
-  <a href="https://github.com/rafaelplayer45">
+  <a href="https://github.com/Deimos45">
     <img src="https://img.shields.io/badge/GitHub-Rafael%20Fernandes-181717?style=for-the-badge&logo=github" />
   </a>
 </p>
