@@ -48,7 +48,7 @@
   <a href="https://www.linkedin.com/">
     <img src="https://img.shields.io/badge/LinkedIn-Conecte--se%20comigo-0A66C2?style=for-the-badge&logo=linkedin" />
   </a>
-  <a href="mailto:SEU_EMAIL">
+  <a href="mailto:rafaelplayer45@gmail.com">
     <img src="https://img.shields.io/badge/Email-Entre%20em%20contato-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
 </p>
