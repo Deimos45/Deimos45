@@ -42,13 +42,6 @@
   <img src="https://skillicons.dev/icons?i=postgres,supabase" />
 </p>
 
-## 📊 GitHub Stats
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=rafaelplayer45&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rafaelplayer45&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
-
 ## 📫 Contato
 
 <p>
